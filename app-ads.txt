@@ -1,1 +1,15 @@
+# app-ads.txt for Clack! (BatVeil) - upload to https://eraycanmerih.github.io/app-ads.txt
+# Lines starting with # are ignored by ad networks.
+
+# AdMob (already live)
 google.com, pub-7581658495427686, DIRECT, f08c47fec0942fa0
+
+# ---- Mediation networks -------------------------------------------------------
+# Each network shows YOUR exact lines in its dashboard once your account exists.
+# Paste them below, remove the "#" in front, and upload this file again.
+#
+# AppLovin:   dash.applovin.com > Account > app-ads.txt   (starts with: applovin.com, ...)
+# Unity Ads:  cloud.unity.com > Monetization > app-ads.txt (starts with: unity.com, ...)
+# Liftoff:    publisher.vungle.com > Settings > app-ads.txt (starts with: vungle.com, ...)
+# Mintegral:  dev.mintegral.com > App Setting > app-ads.txt (starts with: mintegral.com, ...)
+# Pangle:     pangleglobal.com > Account > app-ads.txt      (starts with: pangleglobal.com, ...)
